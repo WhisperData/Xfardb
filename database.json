@@ -1,1 +1,16 @@
-
+[
+  {
+    "username": "whisper",
+    "password": "10",
+    "expiredDate": "99999-09-99",
+    "role": "high_role",
+    "lastSend": 1767976892668,
+    "uid": "CFA5322F4EE3E0B2"
+  },
+  {
+    "username": "Yonk",
+    "password": "3",
+    "role": "high_role",
+    "expiredDate": "2029-07-20"
+  }
+]
